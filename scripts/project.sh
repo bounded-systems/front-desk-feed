@@ -20,14 +20,30 @@ set -euo pipefail
 
 # TEST SEAMS. The defaults ARE the contract; the variables exist so the test can
 # point the query at a fixture and pin the org/number without a live board.
-# `curl` is stubbed via PATH, which needs no seam.
+# `curl` and `sleep` are stubbed via PATH, which needs no seam.
 : "${FRONT_DESK_GRAPHQL_URL:=https://api.github.com/graphql}"
 : "${FRONT_DESK_ORG:=bounded-systems}"
 : "${FRONT_DESK_PROJECT_NUMBER:=2}"
-# Bounded so a runaway board cannot spin forever. 100 items/page, so this is
-# 20k items of headroom. If it is ever hit the run FAILS rather than emitting a
-# truncated snapshot that looks complete — a partial board read as whole is the
-# failure this file exists to stop repeating at a different layer.
+# Items per page. THIS WAS 100 AND THAT STOPPED WORKING, measured: every
+# scheduled publish from run 45745939040 (2026-11-26) through run 46979217239
+# failed about 25 seconds into the projection, with `Something went wrong while
+# executing your query` where a page should have been. That is GitHub's generic
+# answer for a query it could not finish, which is what a page that outgrew the
+# per-query time budget looks like. Each item drags in up to 20 field values,
+# 20 labels and 10 assignees, so a smaller page is a lighter query. The cursor
+# loop still reads the whole board; only the bite is smaller.
+: "${FRONT_DESK_PAGE_SIZE:=25}"
+# A page GitHub could not finish is asked for again from the SAME cursor, at
+# half the size each time (25, 12, 6, 3, 1 by default), after a pause that
+# doubles. Bounded: when the retries run out the run FAILS exactly as it did
+# before. A one-item page failing too says the trouble is an item on the board,
+# not page weight, which needs a different fix, so the error says which it was.
+: "${FRONT_DESK_RETRIES:=4}"
+: "${FRONT_DESK_RETRY_DELAY:=2}"
+# Bounded so a runaway board cannot spin forever: 20k items of headroom at
+# whatever the page size is. If it is ever hit the run FAILS rather than
+# emitting a truncated snapshot that looks complete — a partial board read as
+# whole is the failure this file exists to stop repeating at a different layer.
 #
 # THIS WAS 20 AND THAT WAS WRONG, measured: run 31606018465, the lane's first
 # live firing, hit the cap. 20 pages assumed the board held only OPEN work
@@ -35,7 +51,9 @@ set -euo pipefail
 # figure is the org's whole history of tracked work, not its backlog. The cap
 # is a runaway guard, not a size estimate, so it is set far above any plausible
 # board; the non-advancing-cursor check below is what actually stops a loop.
-: "${FRONT_DESK_MAX_PAGES:=200}"
+# It is DERIVED from the page size because a fixed 200 pages of 25 would be
+# only 5k items, and a real board would trip it.
+: "${FRONT_DESK_MAX_PAGES:=$(( 20000 / FRONT_DESK_PAGE_SIZE ))}"
 
 # ── the query ────────────────────────────────────────────────────────────────
 # Printed by `--query` so the test can assert that what we ASK for and what the
@@ -73,11 +91,11 @@ set -euo pipefail
 # convention documents the check only once this lane has actually published.
 query_text() {
   cat <<'GQL'
-query($org:String!, $number:Int!, $cursor:String) {
+query($org:String!, $number:Int!, $first:Int!, $cursor:String) {
   organization(login:$org) {
     projectV2(number:$number) {
       title
-      items(first:100, after:$cursor) {
+      items(first:$first, after:$cursor) {
         pageInfo { hasNextPage endCursor }
         nodes {
           id
@@ -116,12 +134,24 @@ GQL
 }
 
 # ── fetch ────────────────────────────────────────────────────────────────────
+# GitHub's answers for a query it could not finish: the generic one every
+# failed publish since 2026-11-26 carried, and the documented timeout. These
+# and ONLY these are retried. Any other error (a missing scope, a bad cursor, a
+# renamed field) fails on the first answer, as it always did.
+overloaded() {
+  jq -e '
+    [.errors[]?.message // ""] as $m
+    | ($m | length) > 0
+      and all($m[]; test("^Something went wrong while executing your query|^We couldn.t respond to your request in time"))
+  ' >/dev/null 2>&1 <<<"$1"
+}
+
 # Emits one raw GraphQL response per line (JSONL) — the pages, unmerged. Follows
 # `hasNextPage` itself rather than leaving the cursor loop inline in the
 # workflow: untested inline shell in a workflow is the shape #399 is open about,
 # and pagination is precisely where a quiet truncation would live.
 fetch_pages() {
-  local cursor=null page=0 body resp next
+  local cursor=null page=0 size retry pause started why body resp next
   while :; do
     page=$((page + 1))
     if [ "$page" -gt "$FRONT_DESK_MAX_PAGES" ]; then
@@ -129,27 +159,56 @@ fetch_pages() {
       return 1
     fi
 
-    body="$(jq -nc \
-      --arg q "$(query_text)" \
-      --arg org "$FRONT_DESK_ORG" \
-      --argjson num "$FRONT_DESK_PROJECT_NUMBER" \
-      --argjson cur "$cursor" \
-      '{query:$q, variables:{org:$org, number:$num, cursor:$cur}}')"
+    # Every page starts at full size; only a page GitHub could not finish
+    # shrinks, so one heavy stretch of the board does not slow the rest.
+    size="$FRONT_DESK_PAGE_SIZE"
+    retry=0
+    while :; do
+      body="$(jq -nc \
+        --arg q "$(query_text)" \
+        --arg org "$FRONT_DESK_ORG" \
+        --argjson num "$FRONT_DESK_PROJECT_NUMBER" \
+        --argjson first "$size" \
+        --argjson cur "$cursor" \
+        '{query:$q, variables:{org:$org, number:$num, first:$first, cursor:$cur}}')"
 
-    if ! resp="$(curl -fsS --max-time 30 \
-      -H "Authorization: bearer ${GITHUB_TOKEN:-}" \
-      -H "Content-Type: application/json" \
-      -X POST -d "$body" "$FRONT_DESK_GRAPHQL_URL")"; then
-      echo "::error title=Front Desk projection did NOT run::the GraphQL fetch failed against $FRONT_DESK_GRAPHQL_URL. No snapshot written; the previous one keeps its own generated_at and will age out on the reader's side rather than being silently replaced by a partial." >&2
-      return 1
-    fi
+      started="$(date +%s)"
+      if ! resp="$(curl -fsS --max-time 30 \
+        -H "Authorization: bearer ${GITHUB_TOKEN:-}" \
+        -H "Content-Type: application/json" \
+        -X POST -d "$body" "$FRONT_DESK_GRAPHQL_URL")"; then
+        echo "::error title=Front Desk projection did NOT run::the GraphQL fetch failed against $FRONT_DESK_GRAPHQL_URL. No snapshot written; the previous one keeps its own generated_at and will age out on the reader's side rather than being silently replaced by a partial." >&2
+        return 1
+      fi
 
-    # A 2xx IS NOT SUCCESS on GraphQL: errors ride in the body with a 200. Same
-    # lesson as service-status-reconcile.sh's non-JSON check, one protocol up.
-    if ! jq -e 'type == "object" and has("data") and (.errors | not)' >/dev/null 2>&1 <<<"$resp"; then
-      echo "::error title=Front Desk projection did NOT run::GraphQL answered without usable data. First 200 chars: $(head -c 200 <<<"$resp" | tr -d '\n')" >&2
+      # A 2xx IS NOT SUCCESS on GraphQL: errors ride in the body with a 200. Same
+      # lesson as service-status-reconcile.sh's non-JSON check, one protocol up.
+      if jq -e 'type == "object" and has("data") and (.errors | not)' >/dev/null 2>&1 <<<"$resp"; then
+        break
+      fi
+
+      if [ "$retry" -lt "$FRONT_DESK_RETRIES" ] && overloaded "$resp"; then
+        retry=$((retry + 1))
+        pause=$(( FRONT_DESK_RETRY_DELAY * (1 << (retry - 1)) ))
+        size=$(( size / 2 ))
+        if [ "$size" -lt 1 ]; then size=1; fi
+        # No page number and no cursor in this line: either hints at the
+        # board's size, private rows included, and this log is public.
+        echo "::warning title=Front Desk projection retrying::GitHub could not finish a page (answered after $(( $(date +%s) - started ))s). Asking again from the same cursor for $size item(s) in ${pause}s, retry $retry of $FRONT_DESK_RETRIES." >&2
+        sleep "$pause"
+        continue
+      fi
+
+      why=""
+      if [ "$retry" -gt 0 ]; then
+        why=" after $retry retries, the last asking for $size item(s)"
+        if [ "$size" -eq 1 ]; then
+          why="$why; a one-item page failing too points at an item on the board, not at page weight"
+        fi
+      fi
+      echo "::error title=Front Desk projection did NOT run::GraphQL answered without usable data${why}. First 200 chars: $(head -c 200 <<<"$resp" | tr -d '\n')" >&2
       return 1
-    fi
+    done
 
     printf '%s\n' "$resp"
 
