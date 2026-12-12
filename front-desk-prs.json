@@ -1,0 +1,282 @@
+{
+  "generated_at": "2026-12-12T11:55:53Z",
+  "feed": "front-desk-prs-public",
+  "visibility_filter": "repo_private == false (default-deny)",
+  "project": {
+    "org": "bounded-systems",
+    "number": 2,
+    "title": "Front Desk"
+  },
+  "items": [
+    {
+      "repo": "bounded-systems/verbspec-mcp",
+      "number": 31,
+      "title": "chore(deps): bump the bun group across 1 directory with 3 updates",
+      "url": "https://github.com/bounded-systems/verbspec-mcp/pull/31",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/verbspec-mcp/actions/runs/48567551749/job/149226368928"
+      }
+    },
+    {
+      "repo": "bounded-systems/prx",
+      "number": 1105,
+      "title": "chore(deps): bump the bun-minor-patch group across 1 directory with 9 updates",
+      "url": "https://github.com/bounded-systems/prx/pull/1105",
+      "labels": [
+        "dependencies"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/prx/actions/runs/47574601857/job/149226316923"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 287,
+      "title": "chore(deps-dev): bump the npm group across 1 directory with 4 updates",
+      "url": "https://github.com/bounded-systems/site/pull/287",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/keycard",
+      "number": 32,
+      "title": "ci: bump serde_json from 1.0.151 to 1.0.154 in /tools in the cargo group",
+      "url": "https://github.com/bounded-systems/keycard/pull/32",
+      "labels": [
+        "dependencies",
+        "rust"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/conformance-kit",
+      "number": 92,
+      "title": "ci: bump ip-address from 10.4.0 to 10.7.5",
+      "url": "https://github.com/bounded-systems/conformance-kit/pull/92",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/conformance-kit/actions/runs/47065722494/job/149226182877"
+      }
+    },
+    {
+      "repo": "bounded-systems/deploy",
+      "number": 26,
+      "title": "ci: bump the actions group across 1 directory with 7 updates",
+      "url": "https://github.com/bounded-systems/deploy/pull/26",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/deploy/actions/runs/46370204536/job/149226081066"
+      }
+    },
+    {
+      "repo": "bounded-systems/keycard",
+      "number": 33,
+      "title": "ci: bump the actions group across 1 directory with 5 updates",
+      "url": "https://github.com/bounded-systems/keycard/pull/33",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/front-desk-scheduler",
+      "number": 203,
+      "title": "ci: bump the actions group across 1 directory with 9 updates",
+      "url": "https://github.com/bounded-systems/front-desk-scheduler/pull/203",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/front-desk-scheduler/actions/runs/46538158977/job/149225923981"
+      }
+    },
+    {
+      "repo": "bounded-systems/door-peercred",
+      "number": 34,
+      "title": "ci: bump the actions group across 1 directory with 7 updates",
+      "url": "https://github.com/bounded-systems/door-peercred/pull/34",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/door-peercred/actions/runs/47063739935/job/149225127919"
+      }
+    },
+    {
+      "repo": "bounded-systems/content-catalog",
+      "number": 115,
+      "title": "chore: refresh merged catalog (run 48889844747)",
+      "url": "https://github.com/bounded-systems/content-catalog/pull/115",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/door-keeper",
+      "number": 53,
+      "title": "ci: bump DeterminateSystems/flakehub-cache-action from 3.24.3 to 3.24.4 in the actions group",
+      "url": "https://github.com/bounded-systems/door-keeper/pull/53",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/door-keeper/actions/runs/47761790369/job/149224605382"
+      }
+    },
+    {
+      "repo": "bounded-systems/door-net",
+      "number": 42,
+      "title": "ci: bump DeterminateSystems/flakehub-cache-action from 3.24.3 to 3.24.5 in the actions group",
+      "url": "https://github.com/bounded-systems/door-net/pull/42",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/door-net/actions/runs/47931871860/job/149224080465"
+      }
+    },
+    {
+      "repo": "bounded-systems/door-concierge",
+      "number": 39,
+      "title": "ci: bump the actions group with 7 updates",
+      "url": "https://github.com/bounded-systems/door-concierge/pull/39",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/door-concierge/actions/runs/47945746357/job/149223751808"
+      }
+    },
+    {
+      "repo": "bounded-systems/conformance",
+      "number": 56,
+      "title": "ci: bump the actions group across 1 directory with 7 updates",
+      "url": "https://github.com/bounded-systems/conformance/pull/56",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/prx",
+      "number": 1121,
+      "title": "chore(release): version packages",
+      "url": "https://github.com/bounded-systems/prx/pull/1121",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/prx/actions/runs/48913115767/job/150441687624"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 296,
+      "title": "ci: bump the actions group across 1 directory with 10 updates",
+      "url": "https://github.com/bounded-systems/site/pull/296",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/.github",
+      "number": 440,
+      "title": "pr-claim: a private repo that names no runner waits instead of passing",
+      "url": "https://github.com/bounded-systems/.github/pull/440",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/.github/actions/runs/48936720147/job/150511680967"
+      }
+    }
+  ],
+  "item_count": 17,
+  "claim_counts": {
+    "compliant": 11,
+    "non_compliant": 0,
+    "not_measured": 0,
+    "pending": 0,
+    "unknown": 6
+  }
+}
