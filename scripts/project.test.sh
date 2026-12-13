@@ -92,6 +92,12 @@ echo "── the query asks for a page size, not a fixed 100"
 q="$(bash "$SCRIPT" --query)"
 has "the page size is a query variable" "$q" 'items(first:$first, after:$cursor)'
 has "and the variable is declared" "$q" '$first:Int!'
+has "the default owner is an organization" "$q" 'organization: organization(login:$org)'
+has "a user-owned board is the same shape under the same alias" \
+  "$(FRONT_DESK_OWNER_KIND=user bash "$SCRIPT" --query)" 'organization: user(login:$org)'
+set +e; kerr="$(FRONT_DESK_OWNER_KIND=enterprise bash "$SCRIPT" --query 2>&1 >/dev/null)"; krc=$?; set -e
+check "an unknown owner kind is refused" "$([ "$krc" -ne 0 ] && echo yes || echo no)" "yes"
+has "and says what it accepts" "$kerr" "must be organization or user"
 
 echo
 echo "── a board that answers: smaller pages, read to the end"

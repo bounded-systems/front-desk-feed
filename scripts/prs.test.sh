@@ -102,6 +102,17 @@ check "claim_counts keeps every state key, zeros included" \
   "$(jq -cr '.claim_counts | keys' <<<"$out")" \
   '["compliant","non_compliant","not_measured","pending","unknown"]'
 
+# Instance config: another owner names its own feed and its own repo prefix, and
+# a public row outside that prefix fails the run rather than being published.
+check "the default feed name is this org's" "$(jq -r .feed <<<"$out")" "front-desk-prs-public"
+check "an instance names its own feed" \
+  "$(fixture | PRS_FEED_NAME=someone-desk-prs-public bash "$SCRIPT" | jq -r .feed)" "someone-desk-prs-public"
+check "rows inside the prefix publish" \
+  "$(fixture | FRONT_DESK_REPO_PREFIX=bounded-systems/ bash "$SCRIPT" | jq -r .item_count)" "2"
+set +e; perr="$(fixture | FRONT_DESK_REPO_PREFIX=someone/ bash "$SCRIPT" 2>&1 >/dev/null)"; prc=$?; set -e
+check "a public row outside the prefix fails the run" "$([ "$prc" -ne 0 ] && echo yes || echo no)" "yes"
+case "$perr" in *"outside FRONT_DESK_REPO_PREFIX=someone/"*) ok "and names the prefix" ;; *) bad "and names the prefix ($perr)" ;; esac
+
 echo
 echo "prs.test.sh: $pass ok, $fail failed"
 [ "$fail" -eq 0 ]
