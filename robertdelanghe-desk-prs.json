@@ -1,0 +1,420 @@
+{
+  "feed": "robertdelanghe-desk-prs",
+  "generated_at": "2026-12-19T18:52:58.893Z",
+  "source": "github search",
+  "queries": [
+    "is:pr is:open author:bdelanghe archived:false -org:empathic is:public"
+  ],
+  "items": [
+    {
+      "repo": "bdelanghe/cake",
+      "number": 439,
+      "title": "fix(land): count a head as signed only when cake verifies Bobby's pinned key on it",
+      "url": "https://github.com/bdelanghe/cake/pull/439",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T18:39:02Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 438,
+      "title": "feat(cake): pr open --approval takes one signed first push of a new branch",
+      "url": "https://github.com/bdelanghe/cake/pull/438",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T18:45:56Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 437,
+      "title": "feat(box): one writable pr/ branch on the cake-box, for the pay fold",
+      "url": "https://github.com/bdelanghe/cake/pull/437",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T18:42:09Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 436,
+      "title": "feat(box): cake box push accepts pr/<name> branches",
+      "url": "https://github.com/bdelanghe/cake/pull/436",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T14:41:26Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 435,
+      "title": "feat(gh): cake gh checks reads why a commit's checks failed or wait",
+      "url": "https://github.com/bdelanghe/cake/pull/435",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T14:50:51Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 434,
+      "title": "feat(land): a crashed or parked land resumes under its original sign",
+      "url": "https://github.com/bdelanghe/cake/pull/434",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T06:30:03Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 433,
+      "title": "build(bazel): build OpenSSL from source in the cargo tests",
+      "url": "https://github.com/bdelanghe/cake/pull/433",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T14:43:46Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 432,
+      "title": "feat(land): branch lock from sign pins, and a sign gate for cake land --prs",
+      "url": "https://github.com/bdelanghe/cake/pull/432",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T18:19:46Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 431,
+      "title": "feat(land): a run's record says what it is for (--why with --prs)",
+      "url": "https://github.com/bdelanghe/cake/pull/431",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T03:50:26Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 430,
+      "title": "ci(bazel): cake_sign's Bazel test, cache writes from main only",
+      "url": "https://github.com/bdelanghe/cake/pull/430",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T14:43:46Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 429,
+      "title": "fix(serve): slice branch names: quality/<slug> served, empathic heads must be pr/",
+      "url": "https://github.com/bdelanghe/cake/pull/429",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T03:53:31Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 427,
+      "title": "feat(box): report a box job as the commit status eval/planar",
+      "url": "https://github.com/bdelanghe/cake/pull/427",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T03:45:50Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 426,
+      "title": "feat(box): --box may name the declared boxes shared-build and fc-seat-warm",
+      "url": "https://github.com/bdelanghe/cake/pull/426",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T03:04:10Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 425,
+      "title": "feat(box): run home's PR checks on a Planar box for one commit",
+      "url": "https://github.com/bdelanghe/cake/pull/425",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T02:34:07Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 424,
+      "title": "feat(land): record land attempts in land.jsonl for a person to read; the record stops nothing",
+      "url": "https://github.com/bdelanghe/cake/pull/424",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T15:04:31Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 418,
+      "title": "Name the CI run on a tree by the tree, not the commit",
+      "url": "https://github.com/bdelanghe/cake/pull/418",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-18T16:04:56Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 414,
+      "title": "nix: build the design site with cli, not the whole workspace",
+      "url": "https://github.com/bdelanghe/cake/pull/414",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T19:32:33Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 405,
+      "title": "A derived plan fridges the plan files the wip carries",
+      "url": "https://github.com/bdelanghe/cake/pull/405",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:55:49Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 402,
+      "title": "A derived bake refuses a changed line no quality reaches",
+      "url": "https://github.com/bdelanghe/cake/pull/402",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:48:28Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 401,
+      "title": "A derived plan pins the names registry it read by sha256",
+      "url": "https://github.com/bdelanghe/cake/pull/401",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:47:41Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 400,
+      "title": "bake reports the cut: plan hash, slice commits, every line in one owner",
+      "url": "https://github.com/bdelanghe/cake/pull/400",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:40:25Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 399,
+      "title": "Remove the clax-check box recipe; checks run in pull request CI, not on the cake-box",
+      "url": "https://github.com/bdelanghe/cake/pull/399",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:37:22Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 397,
+      "title": "cake box fetch: the box reads a GitHub branch through cake, with no credential of its own",
+      "url": "https://github.com/bdelanghe/cake/pull/397",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:27:38Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 395,
+      "title": "Require a stood cake at bake and serve; cake watch re-stands once per upstream move",
+      "url": "https://github.com/bdelanghe/cake/pull/395",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:01:35Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 394,
+      "title": "cake box can start, read and stop a commit-pinned job without cake on the box",
+      "url": "https://github.com/bdelanghe/cake/pull/394",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-16T21:50:00Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 391,
+      "title": "Name a Bazel target without a path, and let BUILD entries follow what they name",
+      "url": "https://github.com/bdelanghe/cake/pull/391",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:14:12Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 340,
+      "title": "cake shop: refresh the snapshot as a patch, hot and cold tiers, --only for events",
+      "url": "https://github.com/bdelanghe/cake/pull/340",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T14:55:30Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 335,
+      "title": "cake ci: every open PR's CI by concern, one screen at /ci, rerun dry by default",
+      "url": "https://github.com/bdelanghe/cake/pull/335",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T14:55:28Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 329,
+      "title": "stand: keep a conflicted stand on refs/cake/retouch/<wip> with jj; To retouch item",
+      "url": "https://github.com/bdelanghe/cake/pull/329",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T14:55:32Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 320,
+      "title": "Each slice and its pull request is one pipeline record, the schema Changeling reads",
+      "url": "https://github.com/bdelanghe/cake/pull/320",
+      "labels": [
+        "cake"
+      ],
+      "draft": false,
+      "updated_at": "2026-12-15T10:06:45Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 317,
+      "title": "One table of cake's operations; the CLI, /api, WebMCP and a new cake mcp come from it",
+      "url": "https://github.com/bdelanghe/cake/pull/317",
+      "labels": [
+        "cake"
+      ],
+      "draft": false,
+      "updated_at": "2026-12-15T10:06:44Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 312,
+      "title": "Each slice names its selector kinds; one cut by named selectors alone is tagged sel:semantic",
+      "url": "https://github.com/bdelanghe/cake/pull/312",
+      "labels": [
+        "cake"
+      ],
+      "draft": false,
+      "updated_at": "2026-12-15T10:06:41Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 311,
+      "title": "A qual:<kind> tag for each kind of open claim on a slice, on its PR and its shop page",
+      "url": "https://github.com/bdelanghe/cake/pull/311",
+      "labels": [
+        "cake"
+      ],
+      "draft": false,
+      "updated_at": "2026-12-15T10:06:40Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 310,
+      "title": "A red PR gives back the people cake asked, and asks them again once green",
+      "url": "https://github.com/bdelanghe/cake/pull/310",
+      "labels": [
+        "cake"
+      ],
+      "draft": false,
+      "updated_at": "2026-12-15T10:06:38Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 309,
+      "title": "The bakers are the shop's awning, its name a sticker, and the cake waves in the window",
+      "url": "https://github.com/bdelanghe/cake/pull/309",
+      "labels": [
+        "cake"
+      ],
+      "draft": false,
+      "updated_at": "2026-12-15T10:06:37Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 307,
+      "title": "Behind a baker's door, what needs him is that baker's alone, and each card names its baker",
+      "url": "https://github.com/bdelanghe/cake/pull/307",
+      "labels": [
+        "cake"
+      ],
+      "draft": false,
+      "updated_at": "2026-12-15T10:06:34Z"
+    },
+    {
+      "repo": "bdelanghe/exe-host",
+      "number": 19,
+      "title": "exe-host-update.timer: ship main within 10 minutes of a merge",
+      "url": "https://github.com/bdelanghe/exe-host/pull/19",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-13T22:12:44Z"
+    },
+    {
+      "repo": "bdelanghe/site",
+      "number": 356,
+      "title": "Add Clax feedback queue with devmode gate",
+      "url": "https://github.com/bdelanghe/site/pull/356",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-15T21:36:51Z"
+    },
+    {
+      "repo": "bounded-systems/ci-workflows",
+      "number": 109,
+      "title": "Install Semgrep from PyPI with uv so code-scan no longer depends on Docker Hub",
+      "url": "https://github.com/bounded-systems/ci-workflows/pull/109",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-16T21:05:13Z"
+    },
+    {
+      "repo": "bounded-systems/claude-box",
+      "number": 285,
+      "title": "docs(handoff): L2/L3 attestation is implemented in keeperd; the open item is tests",
+      "url": "https://github.com/bounded-systems/claude-box/pull/285",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T03:00:55Z"
+    },
+    {
+      "repo": "bounded-systems/front-desk-feed",
+      "number": 21,
+      "title": "Feed producer as shape: user-owned boards, own feed names, a repo-prefix allowlist",
+      "url": "https://github.com/bounded-systems/front-desk-feed/pull/21",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-13T18:31:35Z"
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 2,
+      "title": "route: chrome_hosts open in the person's own Chrome, work_hosts in the work profile",
+      "url": "https://github.com/bounded-systems/tsuji/pull/2",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-13T19:49:01Z"
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 1,
+      "title": "route: launch the app window with a DevTools port, and log every app link",
+      "url": "https://github.com/bounded-systems/tsuji/pull/1",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-13T19:48:29Z"
+    },
+    {
+      "repo": "ericcj/amz_sp_api",
+      "number": 62,
+      "title": "Support multiple versions of the same API: FulfillmentInboundV0",
+      "url": "https://github.com/ericcj/amz_sp_api/pull/62",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-06-19T17:20:17Z"
+    }
+  ]
+}
