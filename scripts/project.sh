@@ -23,6 +23,15 @@ set -euo pipefail
 # `curl` and `sleep` are stubbed via PATH, which needs no seam.
 : "${FRONT_DESK_GRAPHQL_URL:=https://api.github.com/graphql}"
 : "${FRONT_DESK_ORG:=bounded-systems}"
+# Who owns the board: `organization` (the default, today's org board) or `user`,
+# for a person's own project. The query aliases either to `organization`, so every
+# path below reads the same shape whichever kind owns the board. Anything else is
+# refused rather than guessed at.
+: "${FRONT_DESK_OWNER_KIND:=organization}"
+case "$FRONT_DESK_OWNER_KIND" in
+  organization|user) : ;;
+  *) echo "::error title=Front Desk projection did NOT run::FRONT_DESK_OWNER_KIND must be organization or user, got '$FRONT_DESK_OWNER_KIND'." >&2; exit 2 ;;
+esac
 : "${FRONT_DESK_PROJECT_NUMBER:=2}"
 # Items per page. THIS WAS 100 AND THAT STOPPED WORKING, measured: every
 # scheduled publish from run 45745939040 (2026-11-26) through run 46979217239
@@ -90,9 +99,10 @@ set -euo pipefail
 # unwired until this field existed. Emitting it here is the enabling half; the
 # convention documents the check only once this lane has actually published.
 query_text() {
-  cat <<'GQL'
+  local q
+  q="$(cat <<'GQL'
 query($org:String!, $number:Int!, $first:Int!, $cursor:String) {
-  organization(login:$org) {
+  organization: __OWNER_KIND__(login:$org) {
     projectV2(number:$number) {
       title
       items(first:$first, after:$cursor) {
@@ -131,6 +141,8 @@ query($org:String!, $number:Int!, $first:Int!, $cursor:String) {
   }
 }
 GQL
+)"
+  printf '%s\n' "${q/__OWNER_KIND__/$FRONT_DESK_OWNER_KIND}"
 }
 
 # ── fetch ────────────────────────────────────────────────────────────────────

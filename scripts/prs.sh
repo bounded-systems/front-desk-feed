@@ -40,11 +40,13 @@
 # grows a field that DOES name an issue, it must not ride in on a `claim_check`
 # nobody re-read.
 set -euo pipefail
-
-jq '
+# INSTANCE CONFIG: as in public.sh. Defaults are this org's PR feed, unchanged.
+: "${PRS_FEED_NAME:=front-desk-prs-public}"
+: "${FRONT_DESK_REPO_PREFIX:=}"
+jq --arg feed "$PRS_FEED_NAME" --arg prefix "$FRONT_DESK_REPO_PREFIX" '
   {
     generated_at: .generated_at,
-    feed: "front-desk-prs-public",
+    feed: $feed,
     visibility_filter: "repo_private == false (default-deny)",
     project: { org: .project.org, number: .project.number, title: .project.title },
     items: [
@@ -74,4 +76,7 @@ jq '
                        | map({ (.[0]): length }) | add // {}) as $seen
                       | { compliant: 0, non_compliant: 0, not_measured: 0,
                           pending: 0, unknown: 0 } + $seen )
+  | if $prefix != "" and any(.items[]; (.repo | startswith($prefix)) | not)
+    then error("a public PR row lies outside FRONT_DESK_REPO_PREFIX=\($prefix): \([.items[].repo | select(startswith($prefix) | not)] | unique | join(", "))")
+    else . end
 '
