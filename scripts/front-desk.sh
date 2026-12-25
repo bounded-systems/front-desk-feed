@@ -147,8 +147,8 @@ case "$feed_name" in
   *)  die "$EX_UNUSABLE" "unexpected feed name '$feed_name' — expected front-desk-public." ;;
 esac
 
-# A SNAPSHOT THAT CANNOT STATE ITS AGE IS NOT A BOARD. README.md applies that
-# rule to the filter; it holds at least as hard here, because everything below
+# A SNAPSHOT THAT CANNOT STATE ITS AGE IS NOT A BOARD. README.md states that
+# rule, and it is enforced here, because everything below
 # depends on knowing how old this is. Validated by shape first: GNU `date -d`
 # will happily read "2026" as a year and hand back a confident wrong answer.
 stamp="$(jq -r '.generated_at // ""' "$snapshot")"

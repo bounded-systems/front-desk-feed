@@ -103,7 +103,7 @@ construction, so a consumer rendering it should not describe it as "the board".
 Every snapshot carries `generated_at`. The lane publishes hourly; anything much
 older than that means the lane stopped, and a consumer should say so rather than
 quietly serving old ranks. A snapshot that cannot state its age is not a board —
-the filter refuses to produce one.
+the reader refuses to render one.
 
 ## How it is produced
 
