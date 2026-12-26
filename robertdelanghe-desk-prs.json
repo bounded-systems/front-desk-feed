@@ -1,0 +1,1293 @@
+{
+  "feed": "robertdelanghe-desk-prs",
+  "generated_at": "2026-12-26T09:07:27.323Z",
+  "source": "github search",
+  "queries": [
+    "is:pr is:open author:bdelanghe archived:false -org:empathic is:public"
+  ],
+  "items": [
+    {
+      "repo": "bdelanghe/brand",
+      "number": 25,
+      "title": "Verify blessing passkey signatures offline in CI",
+      "url": "https://github.com/bdelanghe/brand/pull/25",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-21T16:28:06Z"
+    },
+    {
+      "repo": "bdelanghe/brand",
+      "number": 21,
+      "title": "svg: take every colour from the design system, and check it in npm test",
+      "url": "https://github.com/bdelanghe/brand/pull/21",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-21T16:26:40Z"
+    },
+    {
+      "repo": "bdelanghe/brand-tools",
+      "number": 9,
+      "title": "docs: add the MIT licence file",
+      "url": "https://github.com/bdelanghe/brand-tools/pull/9",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-25T19:08:11Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 456,
+      "title": "bounded-systems may push a branch and open a pull request, and nothing else",
+      "url": "https://github.com/bdelanghe/cake/pull/456",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-21T08:59:24Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 455,
+      "title": "cake pr close: close one pull request unmerged, with an optional comment first",
+      "url": "https://github.com/bdelanghe/cake/pull/455",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T20:44:56Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 453,
+      "title": "cake box: a bazel-test recipe, a plain repo push and a log read",
+      "url": "https://github.com/bdelanghe/cake/pull/453",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T20:29:07Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 452,
+      "title": "feat(issue): cake issue create, one issue with a title, a body and one held label",
+      "url": "https://github.com/bdelanghe/cake/pull/452",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T20:21:47Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 451,
+      "title": "cake pr push: a plain push, and the two refused classes closed",
+      "url": "https://github.com/bdelanghe/cake/pull/451",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T19:56:32Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 450,
+      "title": "cake repo create: one empty repository, private or public, logged",
+      "url": "https://github.com/bdelanghe/cake/pull/450",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T17:49:30Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 449,
+      "title": "docs(hub): design for following GitHub's job-log redirect",
+      "url": "https://github.com/bdelanghe/cake/pull/449",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T17:57:25Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 448,
+      "title": "cake queue drain: queued heads go to GitHub in the given order",
+      "url": "https://github.com/bdelanghe/cake/pull/448",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T16:56:38Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 447,
+      "title": "ci: check the packaged cake finds no tool by name",
+      "url": "https://github.com/bdelanghe/cake/pull/447",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T17:51:23Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 446,
+      "title": "fix(land): trust only Bobby's key, check the repository before git runs, and redact every sink",
+      "url": "https://github.com/bdelanghe/cake/pull/446",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T20:52:57Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 445,
+      "title": "ci: build cake with its tools pinned to flake.lock's store paths",
+      "url": "https://github.com/bdelanghe/cake/pull/445",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T17:50:42Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 444,
+      "title": "cake pr push: a plain push, no force and no lease; pr open pushes the same way",
+      "url": "https://github.com/bdelanghe/cake/pull/444",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T20:40:12Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 443,
+      "title": "cake queue: a patch queue's rules, log and listing",
+      "url": "https://github.com/bdelanghe/cake/pull/443",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T15:58:34Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 442,
+      "title": "cake pinned: is a head pinned by an intent or a Codex verdict",
+      "url": "https://github.com/bdelanghe/cake/pull/442",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T15:56:34Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 441,
+      "title": "build(flake): bake the /nix/store paths of git, ssh and gh into cake at build time",
+      "url": "https://github.com/bdelanghe/cake/pull/441",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T20:59:50Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 440,
+      "title": "fix(land): pin the base with the head, record only proven landings, and seal git and gh",
+      "url": "https://github.com/bdelanghe/cake/pull/440",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T20:43:51Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 439,
+      "title": "fix(land): count a head as signed only when cake verifies Bobby's pinned key on it",
+      "url": "https://github.com/bdelanghe/cake/pull/439",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T16:17:04Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 438,
+      "title": "feat(cake): pr open --approval takes one signed first push of a new branch",
+      "url": "https://github.com/bdelanghe/cake/pull/438",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T18:45:56Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 437,
+      "title": "feat(box): one writable pr/ branch on the cake-box, for the pay fold",
+      "url": "https://github.com/bdelanghe/cake/pull/437",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T18:42:09Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 436,
+      "title": "feat(box): cake box push accepts pr/<name> branches",
+      "url": "https://github.com/bdelanghe/cake/pull/436",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T14:41:26Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 435,
+      "title": "feat(gh): cake gh checks reads why a commit's checks failed or wait",
+      "url": "https://github.com/bdelanghe/cake/pull/435",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T14:50:51Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 434,
+      "title": "feat(land): a crashed or parked land resumes under its original sign",
+      "url": "https://github.com/bdelanghe/cake/pull/434",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T06:30:03Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 433,
+      "title": "build(bazel): build OpenSSL from source in the cargo tests",
+      "url": "https://github.com/bdelanghe/cake/pull/433",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T14:43:46Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 432,
+      "title": "feat(land): branch lock from sign pins, and a sign gate for cake land --prs",
+      "url": "https://github.com/bdelanghe/cake/pull/432",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T18:19:46Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 431,
+      "title": "feat(land): a run's record says what it is for (--why with --prs)",
+      "url": "https://github.com/bdelanghe/cake/pull/431",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T03:50:26Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 430,
+      "title": "ci(bazel): cake_sign's Bazel test, cache writes from main only",
+      "url": "https://github.com/bdelanghe/cake/pull/430",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T14:43:46Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 427,
+      "title": "feat(box): report a box job as the commit status eval/planar",
+      "url": "https://github.com/bdelanghe/cake/pull/427",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T03:45:50Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 426,
+      "title": "feat(box): --box may name the declared boxes shared-build and fc-seat-warm",
+      "url": "https://github.com/bdelanghe/cake/pull/426",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T03:04:10Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 425,
+      "title": "feat(box): run home's PR checks on a Planar box for one commit",
+      "url": "https://github.com/bdelanghe/cake/pull/425",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T18:24:11Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 424,
+      "title": "feat(land): record land attempts in land.jsonl for a person to read; the record stops nothing",
+      "url": "https://github.com/bdelanghe/cake/pull/424",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T15:04:31Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 418,
+      "title": "Name the CI run on a tree by the tree, not the commit",
+      "url": "https://github.com/bdelanghe/cake/pull/418",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-18T16:04:56Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 414,
+      "title": "nix: build the design site with cli, not the whole workspace",
+      "url": "https://github.com/bdelanghe/cake/pull/414",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T19:32:33Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 405,
+      "title": "A derived plan fridges the plan files the wip carries",
+      "url": "https://github.com/bdelanghe/cake/pull/405",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:55:49Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 402,
+      "title": "A derived bake refuses a changed line no quality reaches",
+      "url": "https://github.com/bdelanghe/cake/pull/402",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:48:28Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 401,
+      "title": "A derived plan pins the names registry it read by sha256",
+      "url": "https://github.com/bdelanghe/cake/pull/401",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:47:41Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 400,
+      "title": "bake reports the cut: plan hash, slice commits, every line in one owner",
+      "url": "https://github.com/bdelanghe/cake/pull/400",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:40:25Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 399,
+      "title": "Remove the clax-check box recipe; checks run in pull request CI, not on the cake-box",
+      "url": "https://github.com/bdelanghe/cake/pull/399",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:37:22Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 397,
+      "title": "cake box fetch: the box reads a GitHub branch through cake, with no credential of its own",
+      "url": "https://github.com/bdelanghe/cake/pull/397",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:27:38Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 395,
+      "title": "Require a stood cake at bake and serve; cake watch re-stands once per upstream move",
+      "url": "https://github.com/bdelanghe/cake/pull/395",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:01:35Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 394,
+      "title": "cake box can start, read and stop a commit-pinned job without cake on the box",
+      "url": "https://github.com/bdelanghe/cake/pull/394",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-16T21:50:00Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 391,
+      "title": "Name a Bazel target without a path, and let BUILD entries follow what they name",
+      "url": "https://github.com/bdelanghe/cake/pull/391",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-17T17:14:12Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 340,
+      "title": "cake shop: refresh the snapshot as a patch, hot and cold tiers, --only for events",
+      "url": "https://github.com/bdelanghe/cake/pull/340",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T14:55:30Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 335,
+      "title": "cake ci: every open PR's CI by concern, one screen at /ci, rerun dry by default",
+      "url": "https://github.com/bdelanghe/cake/pull/335",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T14:55:28Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 329,
+      "title": "stand: keep a conflicted stand on refs/cake/retouch/<wip> with jj; To retouch item",
+      "url": "https://github.com/bdelanghe/cake/pull/329",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T14:55:32Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 320,
+      "title": "Each slice and its pull request is one pipeline record, the schema Changeling reads",
+      "url": "https://github.com/bdelanghe/cake/pull/320",
+      "labels": [
+        "cake"
+      ],
+      "draft": false,
+      "updated_at": "2026-12-15T10:06:45Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 317,
+      "title": "One table of cake's operations; the CLI, /api, WebMCP and a new cake mcp come from it",
+      "url": "https://github.com/bdelanghe/cake/pull/317",
+      "labels": [
+        "cake"
+      ],
+      "draft": false,
+      "updated_at": "2026-12-15T10:06:44Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 312,
+      "title": "Each slice names its selector kinds; one cut by named selectors alone is tagged sel:semantic",
+      "url": "https://github.com/bdelanghe/cake/pull/312",
+      "labels": [
+        "cake"
+      ],
+      "draft": false,
+      "updated_at": "2026-12-15T10:06:41Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 311,
+      "title": "A qual:<kind> tag for each kind of open claim on a slice, on its PR and its shop page",
+      "url": "https://github.com/bdelanghe/cake/pull/311",
+      "labels": [
+        "cake"
+      ],
+      "draft": false,
+      "updated_at": "2026-12-15T10:06:40Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 310,
+      "title": "A red PR gives back the people cake asked, and asks them again once green",
+      "url": "https://github.com/bdelanghe/cake/pull/310",
+      "labels": [
+        "cake"
+      ],
+      "draft": false,
+      "updated_at": "2026-12-15T10:06:38Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 309,
+      "title": "The bakers are the shop's awning, its name a sticker, and the cake waves in the window",
+      "url": "https://github.com/bdelanghe/cake/pull/309",
+      "labels": [
+        "cake"
+      ],
+      "draft": false,
+      "updated_at": "2026-12-15T10:06:37Z"
+    },
+    {
+      "repo": "bdelanghe/cake",
+      "number": 307,
+      "title": "Behind a baker's door, what needs him is that baker's alone, and each card names its baker",
+      "url": "https://github.com/bdelanghe/cake/pull/307",
+      "labels": [
+        "cake"
+      ],
+      "draft": false,
+      "updated_at": "2026-12-15T10:06:34Z"
+    },
+    {
+      "repo": "bdelanghe/disk-steward",
+      "number": 10,
+      "title": "README: credit clean-build-caches.sh for the orphaned output base rule",
+      "url": "https://github.com/bdelanghe/disk-steward/pull/10",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-22T20:30:57Z"
+    },
+    {
+      "repo": "bdelanghe/exe-host",
+      "number": 22,
+      "title": "docs: use the tailnet placeholder in two comments",
+      "url": "https://github.com/bdelanghe/exe-host/pull/22",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-25T19:08:16Z"
+    },
+    {
+      "repo": "bdelanghe/exe-host",
+      "number": 21,
+      "title": "emp-hub: cycle and repos on their own tailnet names; desk-style footer",
+      "url": "https://github.com/bdelanghe/exe-host/pull/21",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T18:05:58Z"
+    },
+    {
+      "repo": "bdelanghe/exe-host",
+      "number": 19,
+      "title": "exe-host-update.timer: ship main within 10 minutes of a merge",
+      "url": "https://github.com/bdelanghe/exe-host/pull/19",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-13T22:12:44Z"
+    },
+    {
+      "repo": "bdelanghe/flake-verbs",
+      "number": 12,
+      "title": "docs: name the two surfaces that are wired",
+      "url": "https://github.com/bdelanghe/flake-verbs/pull/12",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-25T19:08:14Z"
+    },
+    {
+      "repo": "bdelanghe/flask-mysql-ngrok",
+      "number": 6,
+      "title": "docs: correct the SECRET_KEY default",
+      "url": "https://github.com/bdelanghe/flask-mysql-ngrok/pull/6",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-25T19:08:15Z"
+    },
+    {
+      "repo": "bdelanghe/fold-core",
+      "number": 73,
+      "title": "docs: remove a path readers cannot open",
+      "url": "https://github.com/bdelanghe/fold-core/pull/73",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-25T19:08:10Z"
+    },
+    {
+      "repo": "bdelanghe/fold-core",
+      "number": 71,
+      "title": "viewer: llms.txt for agents reading Basis without a browser",
+      "url": "https://github.com/bdelanghe/fold-core/pull/71",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T16:05:02Z"
+    },
+    {
+      "repo": "bdelanghe/fold-core",
+      "number": 70,
+      "title": "needs you: each Approvals row carries its Sign and Decline passkey buttons",
+      "url": "https://github.com/bdelanghe/fold-core/pull/70",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T22:57:17Z"
+    },
+    {
+      "repo": "bdelanghe/fold-core",
+      "number": 69,
+      "title": "viewer: Basis is Needs you alone, with its Notify act, loading said as loading",
+      "url": "https://github.com/bdelanghe/fold-core/pull/69",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T00:00:52Z"
+    },
+    {
+      "repo": "bdelanghe/fold-core",
+      "number": 67,
+      "title": "viewer: Basis is Needs you alone, its Notify act drawn, no ?data=, no request storm",
+      "url": "https://github.com/bdelanghe/fold-core/pull/67",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T23:53:16Z"
+    },
+    {
+      "repo": "bdelanghe/fold-core",
+      "number": 66,
+      "title": "needs: notify acts on the page's first screen too",
+      "url": "https://github.com/bdelanghe/fold-core/pull/66",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T21:51:35Z"
+    },
+    {
+      "repo": "bdelanghe/ghostty-nix",
+      "number": 3,
+      "title": "docs: list the two default keybinds",
+      "url": "https://github.com/bdelanghe/ghostty-nix/pull/3",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-25T19:08:17Z"
+    },
+    {
+      "repo": "bdelanghe/praxis",
+      "number": 67,
+      "title": "README: drop the internal plan path",
+      "url": "https://github.com/bdelanghe/praxis/pull/67",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T22:36:30Z"
+    },
+    {
+      "repo": "bdelanghe/praxis",
+      "number": 63,
+      "title": "A read error is not absence: every verb refuses on an unreadable record",
+      "url": "https://github.com/bdelanghe/praxis/pull/63",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T00:39:21Z"
+    },
+    {
+      "repo": "bdelanghe/praxis",
+      "number": 62,
+      "title": "chitin: spawn with a cleared environment so a caller's CHITIN_* cannot redirect it",
+      "url": "https://github.com/bdelanghe/praxis/pull/62",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T23:10:38Z"
+    },
+    {
+      "repo": "bdelanghe/praxis",
+      "number": 61,
+      "title": "gate: a sign is used once across nodes; dispatch waits on starts, uses travel, an unknown use is refused",
+      "url": "https://github.com/bdelanghe/praxis/pull/61",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T22:04:03Z"
+    },
+    {
+      "repo": "bdelanghe/praxis",
+      "number": 59,
+      "title": "show: a signed job reads signed, not started; a run report says only what happened",
+      "url": "https://github.com/bdelanghe/praxis/pull/59",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T16:50:39Z"
+    },
+    {
+      "repo": "bdelanghe/praxis",
+      "number": 58,
+      "title": "No verb takes bobby as the seat that asks or acts; report a queued sign only for a real intent",
+      "url": "https://github.com/bdelanghe/praxis/pull/58",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T16:50:04Z"
+    },
+    {
+      "repo": "bdelanghe/praxis",
+      "number": 57,
+      "title": "remote: a job runs in a Planar box with the box's own login and system PATH",
+      "url": "https://github.com/bdelanghe/praxis/pull/57",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T00:14:00Z"
+    },
+    {
+      "repo": "bdelanghe/praxis",
+      "number": 55,
+      "title": "praxis: crane deps split; tests as a cargo-nextest check",
+      "url": "https://github.com/bdelanghe/praxis/pull/55",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-13T20:01:34Z"
+    },
+    {
+      "repo": "bdelanghe/site",
+      "number": 385,
+      "title": "provenance: place graph nodes on the page as W3C Web Annotations; color pass in four modes",
+      "url": "https://github.com/bdelanghe/site/pull/385",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-21T00:19:25Z"
+    },
+    {
+      "repo": "bdelanghe/site",
+      "number": 380,
+      "title": "feat(ci): delivery budget: critical bytes fit one initial congestion window",
+      "url": "https://github.com/bdelanghe/site/pull/380",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-21T00:14:01Z"
+    },
+    {
+      "repo": "bdelanghe/site",
+      "number": 376,
+      "title": "copy: ja locale preview build and a coverage check that warns on untranslated text",
+      "url": "https://github.com/bdelanghe/site/pull/376",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T23:46:09Z"
+    },
+    {
+      "repo": "bdelanghe/site",
+      "number": 375,
+      "title": "design: warn on raw sizes, faces and radii that bypass a brand token (advisory)",
+      "url": "https://github.com/bdelanghe/site/pull/375",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T23:42:38Z"
+    },
+    {
+      "repo": "bdelanghe/site",
+      "number": 373,
+      "title": "fix(design): ruled, not carded: drop the boxed surfaces",
+      "url": "https://github.com/bdelanghe/site/pull/373",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T23:41:27Z"
+    },
+    {
+      "repo": "bdelanghe/site",
+      "number": 372,
+      "title": "fix(design): text-wrap on case answers, spelled-out figure grid",
+      "url": "https://github.com/bdelanghe/site/pull/372",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T23:40:00Z"
+    },
+    {
+      "repo": "bdelanghe/site",
+      "number": 370,
+      "title": "ci(design-check): advisory Impeccable detect job on the built pages (CI-only)",
+      "url": "https://github.com/bdelanghe/site/pull/370",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T23:46:51Z"
+    },
+    {
+      "repo": "bdelanghe/site",
+      "number": 368,
+      "title": "audit: record Bobby's sign on 39 robertdelanghe.dev label and fact strings",
+      "url": "https://github.com/bdelanghe/site/pull/368",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T22:53:54Z"
+    },
+    {
+      "repo": "bdelanghe/site",
+      "number": 367,
+      "title": "ci(deploy): repin site-deploy.yml to .github main (close expired ceremony issues, desk approval notice)",
+      "url": "https://github.com/bdelanghe/site/pull/367",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T22:39:59Z"
+    },
+    {
+      "repo": "bdelanghe/site",
+      "number": 364,
+      "title": "fix(cards): generate social cards only for published posts",
+      "url": "https://github.com/bdelanghe/site/pull/364",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T22:01:46Z"
+    },
+    {
+      "repo": "bdelanghe/site",
+      "number": 360,
+      "title": "Pangram gate: required, fail closed, on phobos; checkText for cross-repo callers",
+      "url": "https://github.com/bdelanghe/site/pull/360",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-21T01:28:56Z"
+    },
+    {
+      "repo": "bdelanghe/site",
+      "number": 358,
+      "title": "hashnode: cross-post drafts through the Hashnode MCP server",
+      "url": "https://github.com/bdelanghe/site/pull/358",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T21:33:23Z"
+    },
+    {
+      "repo": "bdelanghe/site",
+      "number": 356,
+      "title": "Add Clax feedback queue with devmode gate",
+      "url": "https://github.com/bdelanghe/site/pull/356",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-15T21:36:51Z"
+    },
+    {
+      "repo": "bounded-systems/aya",
+      "number": 2,
+      "title": "docs: say the project is not started, add the MIT licence",
+      "url": "https://github.com/bounded-systems/aya/pull/2",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-25T19:30:30Z"
+    },
+    {
+      "repo": "bounded-systems/baobab",
+      "number": 43,
+      "title": "docs: correct the licence holder",
+      "url": "https://github.com/bounded-systems/baobab/pull/43",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:16:10Z"
+    },
+    {
+      "repo": "bounded-systems/baobab",
+      "number": 36,
+      "title": "attestation: optional advisory designCheck in component/v0 (outside the address); design-check hook",
+      "url": "https://github.com/bounded-systems/baobab/pull/36",
+      "labels": [],
+      "draft": true,
+      "updated_at": "2026-12-20T23:36:14Z"
+    },
+    {
+      "repo": "bounded-systems/baobab",
+      "number": 35,
+      "title": "spike: hover and focus states, via a class plus a scoped style block",
+      "url": "https://github.com/bounded-systems/baobab/pull/35",
+      "labels": [],
+      "draft": true,
+      "updated_at": "2026-12-20T23:39:58Z"
+    },
+    {
+      "repo": "bounded-systems/bounded.tools",
+      "number": 94,
+      "title": "docs: correct the licence holder",
+      "url": "https://github.com/bounded-systems/bounded.tools/pull/94",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:16:15Z"
+    },
+    {
+      "repo": "bounded-systems/brand",
+      "number": 86,
+      "title": "type: derive the font sizes from one modular scale, proven in Lean",
+      "url": "https://github.com/bounded-systems/brand/pull/86",
+      "labels": [],
+      "draft": true,
+      "updated_at": "2026-12-21T00:19:54Z"
+    },
+    {
+      "repo": "bounded-systems/brand",
+      "number": 85,
+      "title": "design-check: advisory Impeccable detect check and edit hook (no ignore list)",
+      "url": "https://github.com/bounded-systems/brand/pull/85",
+      "labels": [],
+      "draft": true,
+      "updated_at": "2026-12-20T23:36:09Z"
+    },
+    {
+      "repo": "bounded-systems/brand",
+      "number": 84,
+      "title": "tokens: hover and focus-ring state tokens",
+      "url": "https://github.com/bounded-systems/brand/pull/84",
+      "labels": [],
+      "draft": true,
+      "updated_at": "2026-12-20T23:39:53Z"
+    },
+    {
+      "repo": "bounded-systems/brand",
+      "number": 83,
+      "title": "tokens: IBM Plex Sans for display, neutral paper #F5F5F5",
+      "url": "https://github.com/bounded-systems/brand/pull/83",
+      "labels": [],
+      "draft": true,
+      "updated_at": "2026-12-20T23:39:42Z"
+    },
+    {
+      "repo": "bounded-systems/ci-workflows",
+      "number": 114,
+      "title": "scans: the embedded Python runs isolated (-I), so the scanned checkout cannot shadow its imports",
+      "url": "https://github.com/bounded-systems/ci-workflows/pull/114",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T21:16:35Z"
+    },
+    {
+      "repo": "bounded-systems/ci-workflows",
+      "number": 111,
+      "title": "osv-scan: self-hosted runners run osv-scanner from a fixed nixpkgs store path; hosted keeps the digest-pinned install",
+      "url": "https://github.com/bounded-systems/ci-workflows/pull/111",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T23:11:10Z"
+    },
+    {
+      "repo": "bounded-systems/ci-workflows",
+      "number": 109,
+      "title": "Install Semgrep from PyPI with uv so code-scan no longer depends on Docker Hub",
+      "url": "https://github.com/bounded-systems/ci-workflows/pull/109",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-16T21:05:13Z"
+    },
+    {
+      "repo": "bounded-systems/claude-box",
+      "number": 290,
+      "title": "docs: correct the README opening",
+      "url": "https://github.com/bounded-systems/claude-box/pull/290",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T04:33:42Z"
+    },
+    {
+      "repo": "bounded-systems/claude-box",
+      "number": 289,
+      "title": "docs: remove the account commands, correct the image contents",
+      "url": "https://github.com/bounded-systems/claude-box/pull/289",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-25T19:28:21Z"
+    },
+    {
+      "repo": "bounded-systems/claude-box",
+      "number": 285,
+      "title": "docs(handoff): L2/L3 attestation is implemented in keeperd; the open item is tests",
+      "url": "https://github.com/bounded-systems/claude-box/pull/285",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-19T03:00:55Z"
+    },
+    {
+      "repo": "bounded-systems/claude-token-tools",
+      "number": 34,
+      "title": "docs: add zod's licence notice, correct the licence holder",
+      "url": "https://github.com/bounded-systems/claude-token-tools/pull/34",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:15:53Z"
+    },
+    {
+      "repo": "bounded-systems/conformance-kit",
+      "number": 102,
+      "title": "docs: name shacl-engine and the pinned mint tag",
+      "url": "https://github.com/bounded-systems/conformance-kit/pull/102",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T04:33:44Z"
+    },
+    {
+      "repo": "bounded-systems/content-catalog",
+      "number": 117,
+      "title": "docs: correct the licence holder",
+      "url": "https://github.com/bounded-systems/content-catalog/pull/117",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:16:17Z"
+    },
+    {
+      "repo": "bounded-systems/descriptor-kit",
+      "number": 29,
+      "title": "docs: add the install step",
+      "url": "https://github.com/bounded-systems/descriptor-kit/pull/29",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:16:05Z"
+    },
+    {
+      "repo": "bounded-systems/door-kit",
+      "number": 62,
+      "title": "docs: add install and import lines, align the version",
+      "url": "https://github.com/bounded-systems/door-kit/pull/62",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T04:33:49Z"
+    },
+    {
+      "repo": "bounded-systems/door-net",
+      "number": 47,
+      "title": "docs: point to door-peercred",
+      "url": "https://github.com/bounded-systems/door-net/pull/47",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T04:33:50Z"
+    },
+    {
+      "repo": "bounded-systems/door-scout",
+      "number": 47,
+      "title": "docs: change the licence to MIT",
+      "url": "https://github.com/bounded-systems/door-scout/pull/47",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:16:20Z"
+    },
+    {
+      "repo": "bounded-systems/dx",
+      "number": 7,
+      "title": "nix: make `nix flake check` pass on Linux, and run it on hosted CI",
+      "url": "https://github.com/bounded-systems/dx/pull/7",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-24T00:44:04Z"
+    },
+    {
+      "repo": "bounded-systems/facilities",
+      "number": 33,
+      "title": "docs: add a README",
+      "url": "https://github.com/bounded-systems/facilities/pull/33",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:14:53Z"
+    },
+    {
+      "repo": "bounded-systems/fold-engine",
+      "number": 58,
+      "title": "docs: remove the no Python sentence",
+      "url": "https://github.com/bounded-systems/fold-engine/pull/58",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T04:33:55Z"
+    },
+    {
+      "repo": "bounded-systems/front-desk-feed",
+      "number": 21,
+      "title": "Feed producer as shape: user-owned boards, own feed names, a repo-prefix allowlist",
+      "url": "https://github.com/bounded-systems/front-desk-feed/pull/21",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-13T18:31:35Z"
+    },
+    {
+      "repo": "bounded-systems/gh-action-brand-checks",
+      "number": 23,
+      "title": "docs: remove a reference readers cannot open",
+      "url": "https://github.com/bounded-systems/gh-action-brand-checks/pull/23",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:15:55Z"
+    },
+    {
+      "repo": "bounded-systems/gh-action-contracts",
+      "number": 21,
+      "title": "docs: remove a reference readers cannot open",
+      "url": "https://github.com/bounded-systems/gh-action-contracts/pull/21",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:15:58Z"
+    },
+    {
+      "repo": "bounded-systems/gh-action-node-uniqueness",
+      "number": 23,
+      "title": "docs: remove a reference readers cannot open",
+      "url": "https://github.com/bounded-systems/gh-action-node-uniqueness/pull/23",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:16:00Z"
+    },
+    {
+      "repo": "bounded-systems/git-ast",
+      "number": 77,
+      "title": "docs: say that HTML is handled too",
+      "url": "https://github.com/bounded-systems/git-ast/pull/77",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:16:03Z"
+    },
+    {
+      "repo": "bounded-systems/hanko",
+      "number": 13,
+      "title": "Add a listening trial for pairing two machines, on made-up data",
+      "url": "https://github.com/bounded-systems/hanko/pull/13",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-24T23:17:47Z"
+    },
+    {
+      "repo": "bounded-systems/kata",
+      "number": 2,
+      "title": "Seed kata from pinned tree 6aee4c5f",
+      "url": "https://github.com/bounded-systems/kata/pull/2",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-21T17:03:29Z"
+    },
+    {
+      "repo": "bounded-systems/keycard",
+      "number": 42,
+      "title": "specs/tla: update the tla2tools checksum",
+      "url": "https://github.com/bounded-systems/keycard/pull/42",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:16:09Z"
+    },
+    {
+      "repo": "bounded-systems/keycard",
+      "number": 41,
+      "title": "docs: name the type the theorem is stated over",
+      "url": "https://github.com/bounded-systems/keycard/pull/41",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T04:34:10Z"
+    },
+    {
+      "repo": "bounded-systems/ocap-provenance",
+      "number": 51,
+      "title": "docs: remove launcherd as a producer, align the version",
+      "url": "https://github.com/bounded-systems/ocap-provenance/pull/51",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:15:05Z"
+    },
+    {
+      "repo": "bounded-systems/schema-bridge",
+      "number": 24,
+      "title": "docs: say what TRUNK_YAML_PATH points to, correct the licence holder",
+      "url": "https://github.com/bounded-systems/schema-bridge/pull/24",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:15:49Z"
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 314,
+      "title": "docs: say how the brand is pinned",
+      "url": "https://github.com/bounded-systems/site/pull/314",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T04:34:23Z"
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 305,
+      "title": "fix(hero): drop the \"Bounded Systems\" eyebrow above the h1",
+      "url": "https://github.com/bounded-systems/site/pull/305",
+      "labels": [],
+      "draft": true,
+      "updated_at": "2026-12-20T23:39:47Z"
+    },
+    {
+      "repo": "bounded-systems/synoptic",
+      "number": 35,
+      "title": "docs: say that validate needs conformance-kit",
+      "url": "https://github.com/bounded-systems/synoptic/pull/35",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T05:15:39Z"
+    },
+    {
+      "repo": "bounded-systems/toolpath",
+      "number": 13,
+      "title": "docs: correct the library imports and the track step options",
+      "url": "https://github.com/bounded-systems/toolpath/pull/13",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-26T04:34:32Z"
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 8,
+      "title": "app: the Swift shell asks the Rust core (uniffi); route.sh only opens",
+      "url": "https://github.com/bounded-systems/tsuji/pull/8",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T19:42:59Z"
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 7,
+      "title": "core: the route's decision as a Rust crate with tsuji route <url>",
+      "url": "https://github.com/bounded-systems/tsuji/pull/7",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T18:59:10Z"
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 6,
+      "title": "docs: design note — Rust core, native shells, facto, PR order",
+      "url": "https://github.com/bounded-systems/tsuji/pull/6",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T19:37:35Z"
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 5,
+      "title": "tsuji: port the handler from Swift to Rust (objc2), built with crane",
+      "url": "https://github.com/bounded-systems/tsuji/pull/5",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T18:51:23Z"
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 4,
+      "title": "ci: do not run fork pull requests on the self-hosted runner",
+      "url": "https://github.com/bounded-systems/tsuji/pull/4",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T17:30:32Z"
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 3,
+      "title": "route: Safari takes public links by default",
+      "url": "https://github.com/bounded-systems/tsuji/pull/3",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-20T17:26:02Z"
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 2,
+      "title": "route: chrome_hosts open in the person's own Chrome, work_hosts in the work profile",
+      "url": "https://github.com/bounded-systems/tsuji/pull/2",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-13T19:49:01Z"
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 1,
+      "title": "route: launch the app window with a DevTools port, and log every app link",
+      "url": "https://github.com/bounded-systems/tsuji/pull/1",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-13T19:48:29Z"
+    },
+    {
+      "repo": "bounded-systems/verbspec",
+      "number": 57,
+      "title": "Answer three JSON-RPC requests that made the dispatcher throw",
+      "url": "https://github.com/bounded-systems/verbspec/pull/57",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-23T19:58:54Z"
+    },
+    {
+      "repo": "bounded-systems/verbspec",
+      "number": 52,
+      "title": "Reject JSON-RPC params the verb does not declare",
+      "url": "https://github.com/bounded-systems/verbspec/pull/52",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-23T19:58:40Z"
+    },
+    {
+      "repo": "bounded-systems/verbspec",
+      "number": 51,
+      "title": "Reject registries whose verbs project to the same name",
+      "url": "https://github.com/bounded-systems/verbspec/pull/51",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-23T19:58:37Z"
+    },
+    {
+      "repo": "bounded-systems/verbspec",
+      "number": 50,
+      "title": "Answer a null JSON-RPC line, and stop answering notifications",
+      "url": "https://github.com/bounded-systems/verbspec/pull/50",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-12-23T19:58:23Z"
+    },
+    {
+      "repo": "ericcj/amz_sp_api",
+      "number": 62,
+      "title": "Support multiple versions of the same API: FulfillmentInboundV0",
+      "url": "https://github.com/ericcj/amz_sp_api/pull/62",
+      "labels": [],
+      "draft": false,
+      "updated_at": "2026-06-19T17:20:17Z"
+    }
+  ]
+}
