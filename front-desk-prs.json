@@ -1,0 +1,1745 @@
+{
+  "generated_at": "2027-01-02T14:44:28Z",
+  "feed": "front-desk-prs-public",
+  "visibility_filter": "repo_private == false (default-deny)",
+  "project": {
+    "org": "bounded-systems",
+    "number": 2,
+    "title": "Front Desk"
+  },
+  "items": [
+    {
+      "repo": "bounded-systems/keycard",
+      "number": 32,
+      "title": "ci: bump serde_json from 1.0.151 to 1.0.154 in /tools in the cargo group",
+      "url": "https://github.com/bounded-systems/keycard/pull/32",
+      "labels": [
+        "dependencies",
+        "rust"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/conformance-kit",
+      "number": 92,
+      "title": "ci: bump ip-address from 10.4.0 to 10.7.5",
+      "url": "https://github.com/bounded-systems/conformance-kit/pull/92",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/conformance-kit/actions/runs/47065722494/job/149226182877"
+      }
+    },
+    {
+      "repo": "bounded-systems/deploy",
+      "number": 26,
+      "title": "ci: bump the actions group across 1 directory with 7 updates",
+      "url": "https://github.com/bounded-systems/deploy/pull/26",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/deploy/actions/runs/46370204536/job/149226081066"
+      }
+    },
+    {
+      "repo": "bounded-systems/keycard",
+      "number": 33,
+      "title": "ci: bump the actions group across 1 directory with 5 updates",
+      "url": "https://github.com/bounded-systems/keycard/pull/33",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/front-desk-scheduler",
+      "number": 203,
+      "title": "ci: bump the actions group across 1 directory with 9 updates",
+      "url": "https://github.com/bounded-systems/front-desk-scheduler/pull/203",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/front-desk-scheduler/actions/runs/46538158977/job/149225923981"
+      }
+    },
+    {
+      "repo": "bounded-systems/door-peercred",
+      "number": 34,
+      "title": "ci: bump the actions group across 1 directory with 7 updates",
+      "url": "https://github.com/bounded-systems/door-peercred/pull/34",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/door-peercred/actions/runs/52395467659/job/162070414443"
+      }
+    },
+    {
+      "repo": "bounded-systems/door-concierge",
+      "number": 39,
+      "title": "ci: bump the actions group across 1 directory with 7 updates",
+      "url": "https://github.com/bounded-systems/door-concierge/pull/39",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/door-concierge/actions/runs/52409478538/job/162117659550"
+      }
+    },
+    {
+      "repo": "bounded-systems/conformance",
+      "number": 56,
+      "title": "ci: bump the actions group across 1 directory with 7 updates",
+      "url": "https://github.com/bounded-systems/conformance/pull/56",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 296,
+      "title": "ci: bump the actions group across 1 directory with 10 updates",
+      "url": "https://github.com/bounded-systems/site/pull/296",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/door-net",
+      "number": 44,
+      "title": "ci: bump the actions group across 1 directory with 7 updates",
+      "url": "https://github.com/bounded-systems/door-net/pull/44",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/door-net/actions/runs/52396931314/job/162075367436"
+      }
+    },
+    {
+      "repo": "bounded-systems/front-desk-feed",
+      "number": 21,
+      "title": "Feed producer as shape: user-owned boards, own feed names, a repo-prefix allowlist",
+      "url": "https://github.com/bounded-systems/front-desk-feed/pull/21",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/front-desk-feed/actions/runs/49147362653/job/151186048342"
+      }
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 1,
+      "title": "route: launch the app window with a DevTools port, and log every app link",
+      "url": "https://github.com/bounded-systems/tsuji/pull/1",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 2,
+      "title": "route: chrome_hosts open in the person's own Chrome, work_hosts in the work profile",
+      "url": "https://github.com/bounded-systems/tsuji/pull/2",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/git-ast",
+      "number": 74,
+      "title": "ci: bump the actions group across 1 directory with 5 updates",
+      "url": "https://github.com/bounded-systems/git-ast/pull/74",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/git-ast/actions/runs/52267734065/job/161636778203"
+      }
+    },
+    {
+      "repo": "bounded-systems/cas",
+      "number": 36,
+      "title": "ci: bump the actions group across 1 directory with 6 updates",
+      "url": "https://github.com/bounded-systems/cas/pull/36",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/cas/actions/runs/51494657625/job/159138571683"
+      }
+    },
+    {
+      "repo": "bounded-systems/bounded.tools",
+      "number": 92,
+      "title": "ci: bump the actions group across 1 directory with 5 updates",
+      "url": "https://github.com/bounded-systems/bounded.tools/pull/92",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/bounded.tools/actions/runs/52341645173/job/161886229990"
+      }
+    },
+    {
+      "repo": "bounded-systems/installer",
+      "number": 30,
+      "title": "ci: bump the actions group across 1 directory with 6 updates",
+      "url": "https://github.com/bounded-systems/installer/pull/30",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/installer/actions/runs/52350617210/job/161917045192"
+      }
+    },
+    {
+      "repo": "bounded-systems/mint",
+      "number": 76,
+      "title": "ci: bump the actions group across 1 directory with 6 updates",
+      "url": "https://github.com/bounded-systems/mint/pull/76",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/mint/actions/runs/52366370339/job/161970971839"
+      }
+    },
+    {
+      "repo": "bounded-systems/descriptor-kit",
+      "number": 26,
+      "title": "ci: bump the actions group across 1 directory with 5 updates",
+      "url": "https://github.com/bounded-systems/descriptor-kit/pull/26",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/descriptor-kit/actions/runs/52375109208/job/162001017436"
+      }
+    },
+    {
+      "repo": "bounded-systems/site-mcp",
+      "number": 83,
+      "title": "ci: bump the actions group across 1 directory with 9 updates",
+      "url": "https://github.com/bounded-systems/site-mcp/pull/83",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/site-mcp/actions/runs/52407968918/job/162112609131"
+      }
+    },
+    {
+      "repo": "bounded-systems/ci-workflows",
+      "number": 109,
+      "title": "Install Semgrep from PyPI with uv so code-scan no longer depends on Docker Hub",
+      "url": "https://github.com/bounded-systems/ci-workflows/pull/109",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/ci-workflows/actions/runs/49904646101/job/153801823327"
+      }
+    },
+    {
+      "repo": "bounded-systems/claude-box",
+      "number": 285,
+      "title": "docs(handoff): L2/L3 attestation is implemented in keeperd; the open item is tests",
+      "url": "https://github.com/bounded-systems/claude-box/pull/285",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/ci-workflows",
+      "number": 111,
+      "title": "osv-scan: self-hosted runners run osv-scanner from a fixed nixpkgs store path; hosted keeps the digest-pinned install",
+      "url": "https://github.com/bounded-systems/ci-workflows/pull/111",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/ci-workflows/actions/runs/50552167632/job/155983476172"
+      }
+    },
+    {
+      "repo": "bounded-systems/ci-workflows",
+      "number": 114,
+      "title": "scans: the embedded Python runs isolated (-I), so the scanned checkout cannot shadow its imports",
+      "url": "https://github.com/bounded-systems/ci-workflows/pull/114",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/ci-workflows/actions/runs/50540765955/job/155947866634"
+      }
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 3,
+      "title": "route: Safari takes public links by default",
+      "url": "https://github.com/bounded-systems/tsuji/pull/3",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 4,
+      "title": "ci: do not run fork pull requests on the self-hosted runner",
+      "url": "https://github.com/bounded-systems/tsuji/pull/4",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 5,
+      "title": "tsuji: port the handler from Swift to Rust (objc2), built with crane",
+      "url": "https://github.com/bounded-systems/tsuji/pull/5",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 6,
+      "title": "docs: design note — Rust core, native shells, facto, PR order",
+      "url": "https://github.com/bounded-systems/tsuji/pull/6",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 7,
+      "title": "core: the route's decision as a Rust crate with tsuji route <url>",
+      "url": "https://github.com/bounded-systems/tsuji/pull/7",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/tsuji",
+      "number": 8,
+      "title": "app: the Swift shell asks the Rust core (uniffi); route.sh only opens",
+      "url": "https://github.com/bounded-systems/tsuji/pull/8",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/brand",
+      "number": 83,
+      "title": "tokens: IBM Plex Sans for display, neutral paper #F5F5F5",
+      "url": "https://github.com/bounded-systems/brand/pull/83",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 305,
+      "title": "fix(hero): drop the \"Bounded Systems\" eyebrow above the h1",
+      "url": "https://github.com/bounded-systems/site/pull/305",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/brand",
+      "number": 84,
+      "title": "tokens: hover and focus-ring state tokens",
+      "url": "https://github.com/bounded-systems/brand/pull/84",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/baobab",
+      "number": 35,
+      "title": "spike: hover and focus states, via a class plus a scoped style block",
+      "url": "https://github.com/bounded-systems/baobab/pull/35",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/baobab",
+      "number": 36,
+      "title": "attestation: optional advisory designCheck in component/v0 (outside the address); design-check hook",
+      "url": "https://github.com/bounded-systems/baobab/pull/36",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/brand",
+      "number": 86,
+      "title": "type: derive the font sizes from one modular scale, proven in Lean",
+      "url": "https://github.com/bounded-systems/brand/pull/86",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/brand/actions/runs/50700123785/job/156446819953"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 311,
+      "title": "chore(deps-dev): bump the npm group across 1 directory with 4 updates",
+      "url": "https://github.com/bounded-systems/site/pull/311",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/hooksmith",
+      "number": 170,
+      "title": "ci: bump the actions group across 1 directory with 7 updates",
+      "url": "https://github.com/bounded-systems/hooksmith/pull/170",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/hooksmith/actions/runs/52902259435/job/163779591448"
+      }
+    },
+    {
+      "repo": "bounded-systems/kata",
+      "number": 2,
+      "title": "Seed kata from pinned tree 6aee4c5f",
+      "url": "https://github.com/bounded-systems/kata/pull/2",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/site-mcp",
+      "number": 84,
+      "title": "deps: bump the npm group across 1 directory with 4 updates",
+      "url": "https://github.com/bounded-systems/site-mcp/pull/84",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/verbspec",
+      "number": 50,
+      "title": "Answer a null JSON-RPC line, and stop answering notifications",
+      "url": "https://github.com/bounded-systems/verbspec/pull/50",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/verbspec",
+      "number": 51,
+      "title": "Reject registries whose verbs project to the same name",
+      "url": "https://github.com/bounded-systems/verbspec/pull/51",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/verbspec",
+      "number": 52,
+      "title": "Reject JSON-RPC params the verb does not declare",
+      "url": "https://github.com/bounded-systems/verbspec/pull/52",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/verbspec",
+      "number": 57,
+      "title": "Answer three JSON-RPC requests that made the dispatcher throw",
+      "url": "https://github.com/bounded-systems/verbspec/pull/57",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/hanko",
+      "number": 13,
+      "title": "Add a listening trial for pairing two machines, on made-up data",
+      "url": "https://github.com/bounded-systems/hanko/pull/13",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/hanko/actions/runs/51685000059/job/159769286997"
+      }
+    },
+    {
+      "repo": "bounded-systems/claude-box",
+      "number": 289,
+      "title": "docs: remove the account commands, correct the image contents",
+      "url": "https://github.com/bounded-systems/claude-box/pull/289",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/claude-box/actions/runs/51836517442/job/160257205245"
+      }
+    },
+    {
+      "repo": "bounded-systems/keycard",
+      "number": 41,
+      "title": "docs: name the type the theorem is stated over",
+      "url": "https://github.com/bounded-systems/keycard/pull/41",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/keycard/actions/runs/52020906868/job/160844805151"
+      }
+    },
+    {
+      "repo": "bounded-systems/aya",
+      "number": 2,
+      "title": "docs: say the project is not started, add the MIT licence",
+      "url": "https://github.com/bounded-systems/aya/pull/2",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "not_measured",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 314,
+      "title": "docs: say how the brand is pinned",
+      "url": "https://github.com/bounded-systems/site/pull/314",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/site/actions/runs/51897407434/job/160452691369"
+      }
+    },
+    {
+      "repo": "bounded-systems/door-scout",
+      "number": 47,
+      "title": "docs: change the licence to MIT",
+      "url": "https://github.com/bounded-systems/door-scout/pull/47",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/door-scout/actions/runs/51836829323/job/161155436624"
+      }
+    },
+    {
+      "repo": "bounded-systems/claude-box",
+      "number": 290,
+      "title": "docs: correct the README opening",
+      "url": "https://github.com/bounded-systems/claude-box/pull/290",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/claude-box/actions/runs/51836966565/job/161155407028"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 315,
+      "title": "chore(registry): sync knowledge-graph section from package bounded.*",
+      "url": "https://github.com/bounded-systems/site/pull/315",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "not_measured",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/prx",
+      "number": 1145,
+      "title": "chore(deps): bump the bun-minor-patch group across 1 directory with 10 updates",
+      "url": "https://github.com/bounded-systems/prx/pull/1145",
+      "labels": [
+        "dependencies"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/prx/actions/runs/52015200272/job/160826517036"
+      }
+    },
+    {
+      "repo": "bounded-systems/prx",
+      "number": 1147,
+      "title": "chore(deps): bump bounded-systems/.github/.github/workflows/_auto-merge.yml from 3c4d9e7b478049b5df48705134e7b82eaad0229b to 3849fc67e999f67689790836e59535171e62ff1e",
+      "url": "https://github.com/bounded-systems/prx/pull/1147",
+      "labels": [
+        "dependencies"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/prx/actions/runs/52017321951/job/160833289100"
+      }
+    },
+    {
+      "repo": "bounded-systems/prx",
+      "number": 1154,
+      "title": "chore(release): version packages",
+      "url": "https://github.com/bounded-systems/prx/pull/1154",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/prx/actions/runs/52017116289/job/160832646713"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 316,
+      "title": "chore(registry): sync knowledge-graph section from package bounded.*",
+      "url": "https://github.com/bounded-systems/site/pull/316",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "not_measured",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/door-net",
+      "number": 49,
+      "title": "fix: keep every byte when one side of a tunnel is slow",
+      "url": "https://github.com/bounded-systems/door-net/pull/49",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/door-scout",
+      "number": 49,
+      "title": "fix: include package.json in the scoutd image",
+      "url": "https://github.com/bounded-systems/door-scout/pull/49",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/door-scout",
+      "number": 50,
+      "title": "fix: hash the bytes of a download",
+      "url": "https://github.com/bounded-systems/door-scout/pull/50",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/facilities",
+      "number": 34,
+      "title": "ci: bump the actions group with 3 updates",
+      "url": "https://github.com/bounded-systems/facilities/pull/34",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/facilities/actions/runs/52203200758/job/161429550851"
+      }
+    },
+    {
+      "repo": "bounded-systems/drift-gate",
+      "number": 40,
+      "title": "ci: bump the actions group with 4 updates",
+      "url": "https://github.com/bounded-systems/drift-gate/pull/40",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/drift-gate/actions/runs/52234701772/job/161530248945"
+      }
+    },
+    {
+      "repo": "bounded-systems/door-keeper",
+      "number": 58,
+      "title": "ci: bump the actions group with 6 updates",
+      "url": "https://github.com/bounded-systems/door-keeper/pull/58",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/door-keeper/actions/runs/52237476093/job/161539027427"
+      }
+    },
+    {
+      "repo": "bounded-systems/ci-workflows",
+      "number": 119,
+      "title": "ci: bump the actions group with 4 updates",
+      "url": "https://github.com/bounded-systems/ci-workflows/pull/119",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/ci-workflows/actions/runs/52264805613/job/161627138799"
+      }
+    },
+    {
+      "repo": "bounded-systems/verbspec",
+      "number": 62,
+      "title": "ci: bump the actions group across 1 directory with 6 updates",
+      "url": "https://github.com/bounded-systems/verbspec/pull/62",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/verbspec/actions/runs/52273781820/job/161656928901"
+      }
+    },
+    {
+      "repo": "bounded-systems/fold-engine",
+      "number": 61,
+      "title": "ci: bump the actions group with 3 updates",
+      "url": "https://github.com/bounded-systems/fold-engine/pull/61",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/fold-engine/actions/runs/52285493530/job/161695858317"
+      }
+    },
+    {
+      "repo": "bounded-systems/env",
+      "number": 34,
+      "title": "ci: bump the actions group across 1 directory with 6 updates",
+      "url": "https://github.com/bounded-systems/env/pull/34",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/env/actions/runs/52294832870/job/161726997338"
+      }
+    },
+    {
+      "repo": "bounded-systems/verbspec-mcp",
+      "number": 41,
+      "title": "ci: bump the actions group with 5 updates",
+      "url": "https://github.com/bounded-systems/verbspec-mcp/pull/41",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/verbspec-mcp/actions/runs/52304289777/job/161758613341"
+      }
+    },
+    {
+      "repo": "bounded-systems/hooksmith",
+      "number": 176,
+      "title": "chore(deps): bump the cargo group across 1 directory with 17 updates",
+      "url": "https://github.com/bounded-systems/hooksmith/pull/176",
+      "labels": [
+        "dependencies",
+        "rust"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "unknown",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 317,
+      "title": "chore(registry): sync knowledge-graph section from package bounded.*",
+      "url": "https://github.com/bounded-systems/site/pull/317",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "not_measured",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/trellis",
+      "number": 60,
+      "title": "ci: bump the actions group with 3 updates",
+      "url": "https://github.com/bounded-systems/trellis/pull/60",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/trellis/actions/runs/52368120900/job/161976966901"
+      }
+    },
+    {
+      "repo": "bounded-systems/door-scout",
+      "number": 51,
+      "title": "ci: bump the actions group with 6 updates",
+      "url": "https://github.com/bounded-systems/door-scout/pull/51",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/door-scout/actions/runs/52380293738/job/162018799557"
+      }
+    },
+    {
+      "repo": "bounded-systems/guest-room",
+      "number": 114,
+      "title": "chore(deps): bump bounded-systems/.github/.github/workflows/_auto-merge.yml from 3c4d9e7b478049b5df48705134e7b82eaad0229b to 21f1ec31c7bfb22edecf1dabb76591a1527067af",
+      "url": "https://github.com/bounded-systems/guest-room/pull/114",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/guest-room/actions/runs/52404581229/job/162101254350"
+      }
+    },
+    {
+      "repo": "bounded-systems/ocap-provenance",
+      "number": 53,
+      "title": "ci: bump the actions group across 1 directory with 5 updates",
+      "url": "https://github.com/bounded-systems/ocap-provenance/pull/53",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/ocap-provenance/actions/runs/52904935712/job/163788374440"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 318,
+      "title": "chore(registry): sync knowledge-graph section from package bounded.*",
+      "url": "https://github.com/bounded-systems/site/pull/318",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "not_measured",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 319,
+      "title": "chore(registry): sync knowledge-graph section from package bounded.*",
+      "url": "https://github.com/bounded-systems/site/pull/319",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "not_measured",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/claude-token-tools",
+      "number": 36,
+      "title": "ci: run the hook tests on every pull request",
+      "url": "https://github.com/bounded-systems/claude-token-tools/pull/36",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/claude-token-tools/actions/runs/52881526557/job/163711180365"
+      }
+    },
+    {
+      "repo": "bounded-systems/synoptic",
+      "number": 38,
+      "title": "ci: run the token tests on every pull request",
+      "url": "https://github.com/bounded-systems/synoptic/pull/38",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/synoptic/actions/runs/52881693329/job/163711721705"
+      }
+    },
+    {
+      "repo": "bounded-systems/baobab",
+      "number": 45,
+      "title": "ci: run the tests on every pull request",
+      "url": "https://github.com/bounded-systems/baobab/pull/45",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/baobab/actions/runs/52881725969/job/163711832430"
+      }
+    },
+    {
+      "repo": "bounded-systems/lima-devshell",
+      "number": 32,
+      "title": "ci: run the Rust tests on every pull request",
+      "url": "https://github.com/bounded-systems/lima-devshell/pull/32",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/lima-devshell/actions/runs/52881752135/job/163711915390"
+      }
+    },
+    {
+      "repo": "bounded-systems/gh-project-room",
+      "number": 111,
+      "title": "ci: run the unit tests on every pull request",
+      "url": "https://github.com/bounded-systems/gh-project-room/pull/111",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/gh-project-room/actions/runs/52881815182/job/163712124795"
+      }
+    },
+    {
+      "repo": "bounded-systems/verify",
+      "number": 26,
+      "title": "ci: run the library tests on every pull request",
+      "url": "https://github.com/bounded-systems/verify/pull/26",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/verify/actions/runs/52881905461/job/163712419942"
+      }
+    },
+    {
+      "repo": "bounded-systems/bounded-tools-mcp",
+      "number": 52,
+      "title": "ci: run the server and CLI tests on every pull request",
+      "url": "https://github.com/bounded-systems/bounded-tools-mcp/pull/52",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/bounded-tools-mcp/actions/runs/52883613981/job/163718089299"
+      }
+    },
+    {
+      "repo": "bounded-systems/static-mcp",
+      "number": 65,
+      "title": "ci: run the tests on every pull request",
+      "url": "https://github.com/bounded-systems/static-mcp/pull/65",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/static-mcp/actions/runs/52883625141/job/163718128601"
+      }
+    },
+    {
+      "repo": "bounded-systems/frond",
+      "number": 23,
+      "title": "ci: run the round-trip tests on every pull request",
+      "url": "https://github.com/bounded-systems/frond/pull/23",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/frond/actions/runs/52882743472/job/163715219061"
+      }
+    },
+    {
+      "repo": "bounded-systems/agent-memory",
+      "number": 34,
+      "title": "ci: run the unit tests on every pull request",
+      "url": "https://github.com/bounded-systems/agent-memory/pull/34",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/agent-memory/actions/runs/52882761913/job/163715279346"
+      }
+    },
+    {
+      "repo": "bounded-systems/desk",
+      "number": 199,
+      "title": "render: say the age, the counts and the claim state in words a screen reader can use",
+      "url": "https://github.com/bounded-systems/desk/pull/199",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/desk/actions/runs/52886792042/job/163728849330"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 320,
+      "title": "fix(csp): drop the /rekor inline script and check every script hash",
+      "url": "https://github.com/bounded-systems/site/pull/320",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/site/actions/runs/52890835083/job/163742154908"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 321,
+      "title": "fix(a11y): put the Main menu and the skip link on every page",
+      "url": "https://github.com/bounded-systems/site/pull/321",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/site/actions/runs/52892928526/job/163749085131"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 322,
+      "title": "fix(a11y): make each package on the map a heading",
+      "url": "https://github.com/bounded-systems/site/pull/322",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/site/actions/runs/52892931602/job/163749095261"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 323,
+      "title": "fix(a11y): give the contracts table row headers",
+      "url": "https://github.com/bounded-systems/site/pull/323",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/site/actions/runs/52892933185/job/163749100304"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 324,
+      "title": "fix(a11y): name each evidence link on /conformance after its criterion",
+      "url": "https://github.com/bounded-systems/site/pull/324",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/site/actions/runs/52893037720/job/163749443620"
+      }
+    },
+    {
+      "repo": "bounded-systems/verify",
+      "number": 27,
+      "title": "docs: say what the verifier reads, and that the trusted root needs the network",
+      "url": "https://github.com/bounded-systems/verify/pull/27",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/verify/actions/runs/52893581586/job/163751255006"
+      }
+    },
+    {
+      "repo": "bounded-systems/synoptic",
+      "number": 39,
+      "title": "docs: say which layers validate.mjs runs and what it skips",
+      "url": "https://github.com/bounded-systems/synoptic/pull/39",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/synoptic/actions/runs/52893583487/job/163751261434"
+      }
+    },
+    {
+      "repo": "bounded-systems/baobab",
+      "number": 46,
+      "title": "docs: correct the lock, signing, proofs and roadmap statements",
+      "url": "https://github.com/bounded-systems/baobab/pull/46",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/baobab/actions/runs/52893586223/job/163751271220"
+      }
+    },
+    {
+      "repo": "bounded-systems/gh-project-room",
+      "number": 112,
+      "title": "docs: say what the sweep writes to the live board",
+      "url": "https://github.com/bounded-systems/gh-project-room/pull/112",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/gh-project-room/actions/runs/52893588255/job/163751278702"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 325,
+      "title": "fix(deps): override ws to 8.23.4 for four high advisories",
+      "url": "https://github.com/bounded-systems/site/pull/325",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/site/actions/runs/52894317936/job/163753697452"
+      }
+    },
+    {
+      "repo": "bounded-systems/brand",
+      "number": 91,
+      "title": "ci: state the rights these workflows need",
+      "url": "https://github.com/bounded-systems/brand/pull/91",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/brand/actions/runs/52895403429/job/163757243507"
+      }
+    },
+    {
+      "repo": "bounded-systems/synoptic",
+      "number": 40,
+      "title": "ci: state the rights this workflow needs",
+      "url": "https://github.com/bounded-systems/synoptic/pull/40",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/synoptic/actions/runs/52894844283/job/163755418178"
+      }
+    },
+    {
+      "repo": "bounded-systems/dx",
+      "number": 28,
+      "title": "fix(dx): make the shims run their tools",
+      "url": "https://github.com/bounded-systems/dx/pull/28",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/dx/actions/runs/52924426710/job/163852008609"
+      }
+    },
+    {
+      "repo": "bounded-systems/disposition",
+      "number": 23,
+      "title": "Do not read a missing worktree count as clean",
+      "url": "https://github.com/bounded-systems/disposition/pull/23",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/disposition/actions/runs/52926418816/job/163858512497"
+      }
+    },
+    {
+      "repo": "bounded-systems/conformance-kit",
+      "number": 113,
+      "title": "fix: do not claim AA with no targets, and read units in any case",
+      "url": "https://github.com/bounded-systems/conformance-kit/pull/113",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/conformance-kit/actions/runs/52927207111/job/163861074550"
+      }
+    },
+    {
+      "repo": "bounded-systems/string-audit",
+      "number": 114,
+      "title": "fix: read tokens in nested catalog groups",
+      "url": "https://github.com/bounded-systems/string-audit/pull/114",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/string-audit/actions/runs/52927208779/job/163861079637"
+      }
+    },
+    {
+      "repo": "bounded-systems/dx",
+      "number": 32,
+      "title": "ci: say why a shell or the dx-provenance test fails",
+      "url": "https://github.com/bounded-systems/dx/pull/32",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/dx/actions/runs/52927833926/job/163863096579"
+      }
+    },
+    {
+      "repo": "bounded-systems/dx",
+      "number": 33,
+      "title": "fix(dx-provenance): do not read every process of the machine",
+      "url": "https://github.com/bounded-systems/dx/pull/33",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/dx/actions/runs/52927212831/job/163861093962"
+      }
+    },
+    {
+      "repo": "bounded-systems/policy",
+      "number": 23,
+      "title": "fix: isReadOnly leaves out bd dep, bd sql and git symbolic-ref",
+      "url": "https://github.com/bounded-systems/policy/pull/23",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/policy/actions/runs/52927310544/job/163861417242"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 326,
+      "title": "chore(registry): sync knowledge-graph section from package bounded.*",
+      "url": "https://github.com/bounded-systems/site/pull/326",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "not_measured",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 327,
+      "title": "chore(registry): sync knowledge-graph section from package bounded.*",
+      "url": "https://github.com/bounded-systems/site/pull/327",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "not_measured",
+        "conclusion": null,
+        "url": null
+      }
+    },
+    {
+      "repo": "bounded-systems/scout-wire",
+      "number": 35,
+      "title": "docs: add the 0.4.0 changelog entry",
+      "url": "https://github.com/bounded-systems/scout-wire/pull/35",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/scout-wire/actions/runs/53192656636/job/164721367139"
+      }
+    },
+    {
+      "repo": "bounded-systems/prx",
+      "number": 1155,
+      "title": "ci: run the pages workflow only by hand",
+      "url": "https://github.com/bounded-systems/prx/pull/1155",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/prx/actions/runs/53184975405/job/164697032732"
+      }
+    },
+    {
+      "repo": "bounded-systems/front-desk-scheduler",
+      "number": 210,
+      "title": "fix(reaper): page the lease candidate read past DoltHub's row cap",
+      "url": "https://github.com/bounded-systems/front-desk-scheduler/pull/210",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/front-desk-scheduler/actions/runs/53187452757/job/164704860366"
+      }
+    },
+    {
+      "repo": "bounded-systems/front-desk-scheduler",
+      "number": 211,
+      "title": "fix(shacl): resolve the mirror head without sorting its history",
+      "url": "https://github.com/bounded-systems/front-desk-scheduler/pull/211",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/front-desk-scheduler/actions/runs/53187454403/job/164704865226"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 328,
+      "title": "fix(link-check): skip the claims graph's JSON-LD identifiers",
+      "url": "https://github.com/bounded-systems/site/pull/328",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/site/actions/runs/53192660551/job/164721379662"
+      }
+    },
+    {
+      "repo": "bounded-systems/front-desk-scheduler",
+      "number": 212,
+      "title": "fix(dolthub): resolve the mirror head quickly, and report when it fails",
+      "url": "https://github.com/bounded-systems/front-desk-scheduler/pull/212",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/front-desk-scheduler/actions/runs/53192663482/job/164721388894"
+      }
+    },
+    {
+      "repo": "bounded-systems/front-desk-feed",
+      "number": 26,
+      "title": "ci: run the script tests on main",
+      "url": "https://github.com/bounded-systems/front-desk-feed/pull/26",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/front-desk-feed/actions/runs/53188757904/job/164708981411"
+      }
+    },
+    {
+      "repo": "bounded-systems/prx",
+      "number": 1156,
+      "title": "ci: docs-regen opens its pull request with a broker token",
+      "url": "https://github.com/bounded-systems/prx/pull/1156",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/prx/actions/runs/53192687514/job/164721463540"
+      }
+    },
+    {
+      "repo": "bounded-systems/.github",
+      "number": 456,
+      "title": "Add a receipt step for changes made outside the repository",
+      "url": "https://github.com/bounded-systems/.github/pull/456",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/.github/actions/runs/53189516612/job/164711387514"
+      }
+    },
+    {
+      "repo": "bounded-systems/.github",
+      "number": 457,
+      "title": "site-deploy: leave a receipt for the preview upload and the promote",
+      "url": "https://github.com/bounded-systems/.github/pull/457",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/.github/actions/runs/53189517000/job/164711389040"
+      }
+    },
+    {
+      "repo": "bounded-systems/hanko",
+      "number": 17,
+      "title": "Show why a sign cannot run, and offer decline only",
+      "url": "https://github.com/bounded-systems/hanko/pull/17",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/hanko/actions/runs/53189941511/job/164712742845"
+      }
+    },
+    {
+      "repo": "bounded-systems/.github",
+      "number": 458,
+      "title": "required-baseline: fail a workflow that asks for a hosted Mac",
+      "url": "https://github.com/bounded-systems/.github/pull/458",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/.github/actions/runs/53195518049/job/164730503312"
+      }
+    },
+    {
+      "repo": "bounded-systems/hooksmith",
+      "number": 178,
+      "title": "ci: stop a release until we have a Mac of our own",
+      "url": "https://github.com/bounded-systems/hooksmith/pull/178",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/hooksmith/actions/runs/53195526099/job/164730527782"
+      }
+    },
+    {
+      "repo": "bounded-systems/prx",
+      "number": 1157,
+      "title": "ci: compile the macOS binaries on Linux",
+      "url": "https://github.com/bounded-systems/prx/pull/1157",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/prx/actions/runs/53195527166/job/164730531104"
+      }
+    },
+    {
+      "repo": "bounded-systems/trellis",
+      "number": 61,
+      "title": "Run lattice structure and kit parity checks under the registered status key",
+      "url": "https://github.com/bounded-systems/trellis/pull/61",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/trellis/actions/runs/53245072588/job/164889071298"
+      }
+    },
+    {
+      "repo": "bounded-systems/repo-health",
+      "number": 36,
+      "title": "Enumerate elementary import cycles and preserve direction in baselines",
+      "url": "https://github.com/bounded-systems/repo-health/pull/36",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/repo-health/actions/runs/53244993593/job/164888810212"
+      }
+    },
+    {
+      "repo": "bounded-systems/.github",
+      "number": 460,
+      "title": "Bind claim read-back to the active label generation across both doors",
+      "url": "https://github.com/bounded-systems/.github/pull/460",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "compliant",
+        "conclusion": "success",
+        "url": "https://github.com/bounded-systems/.github/actions/runs/53245427910/job/164890206603"
+      }
+    },
+    {
+      "repo": "bounded-systems/site",
+      "number": 330,
+      "title": "chore(registry): sync knowledge-graph section from package bounded.*",
+      "url": "https://github.com/bounded-systems/site/pull/330",
+      "labels": [],
+      "claimed": false,
+      "claim_check": {
+        "state": "not_measured",
+        "conclusion": null,
+        "url": null
+      }
+    }
+  ],
+  "item_count": 125,
+  "claim_counts": {
+    "compliant": 87,
+    "non_compliant": 0,
+    "not_measured": 9,
+    "pending": 0,
+    "unknown": 29
+  }
+}
